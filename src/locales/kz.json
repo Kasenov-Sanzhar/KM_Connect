@@ -1,0 +1,758 @@
+{
+  "common": {
+    "retry": "Қайталау",
+    "loading": "Жүктелуде…",
+    "scroll": "SCROLL",
+    "back": "← Барлық модельдер",
+    "overview": "Шолу"
+  },
+  "lang": {
+    "switch": "Тіл"
+  },
+  "nav": {
+    "home": "Басты бет",
+    "models": "Модельдер",
+    "configurator": "Конфигуратор",
+    "finance": "Қаржы",
+    "service": "Сервис",
+    "testDrive": "Тест-драйв",
+    "account": "Аккаунт",
+    "signOut": "Шығу",
+    "signIn": "Кіру",
+    "mobileAuth": "КІРУ / KM ID",
+    "mobileAccount": "МЕНІҢ АККАУНТЫМ"
+  },
+  "footer": {
+    "brand": "Kassenov Motors — Қазақстанның автомобиль концерні. 2024 жылы Алматыда құрылған. Сапа мен қолжетімді баға.",
+    "models": "Модельдер",
+    "services": "Сервистер",
+    "contacts": "Байланыс",
+    "city": "Алматы қ.",
+    "street": "Розыбакиев к., 247",
+    "copyright": "© 2024 Kassenov Motors. Барлық құқықтар қорғалған.",
+    "privacy": "Құпиялылық",
+    "terms": "Шарттар"
+  },
+  "footerLinks": {
+    "configurator": "Конфигуратор",
+    "financeCalc": "Қаржы есебі",
+    "booking": "Брондау",
+    "account": "Жеке кабинет",
+    "testDrive": "Тест-драйв",
+    "service": "Сервис"
+  },
+  "social": {
+    "instagram": "Instagram",
+    "telegram": "Telegram",
+    "youtube": "YouTube"
+  },
+  "configurator": {
+    "title": "KM Конфигураторы",
+    "total": "БАРЛЫҒЫ",
+    "sceneLoading": "Сцена жүктелуде…",
+    "viewsAria": "Ракурс",
+    "modelLoadError": "3D модель жүктелмеді. Желіні тексеріңіз немесе қайталаңыз.",
+    "tabs": {
+      "color": "Түс",
+      "trim": "Комплектация",
+      "engine": "Қозғалтқыш",
+      "options": "Опциялар"
+    },
+    "views": {
+      "front": "Алдыңғы",
+      "side": "Бүйірлі",
+      "rear": "Артқы",
+      "top": "Жоғарыдан"
+    },
+    "finish": {
+      "metallic": "Металлик",
+      "gloss": "Жылтыр",
+      "matte": "Мат",
+      "satin": "Сатин"
+    },
+    "selected": "ТАҢДАЛҒАН",
+    "wheelsPrefix": "Дискілер:",
+    "specLabels": {
+      "engine": "Қозғалтқыш",
+      "accel": "0–100",
+      "drive": "Жетек"
+    },
+    "base": "Негізгі",
+    "baseEngine": "Негізгі",
+    "save": "Конфигурацияны сақтау",
+    "saved": "✓ Конфигурация сақталды",
+    "toBooking": "Брондауға →",
+    "summary": "Барлығы",
+    "optionsCount": "Опциялар ({{count}} дана)",
+    "fuelRow": "Шығын: {{v}}",
+    "accelRow": "0–100: {{v}}"
+  },
+  "home": {
+    "more": "Толығырақ",
+    "configure": "Баптау",
+    "modelsTitle": "Модель қатары",
+    "modelsSubtitle": "Өз KM-іңізді таңдаңыз",
+    "discover": "Көбірек білу",
+    "ctaTitle": "Дилермен байланысу",
+    "ctaText": "Тест-драйвке жазылыңыз немесе жеке ұсыныс алыңыз.",
+    "ctaBooking": "Брондау",
+    "ctaTest": "Тест-драйв",
+    "ecosystemTitle": "Екі өнім. Бір аккаунт.",
+    "ecosystemSub": "Үздіксіз тәжірибе.",
+    "ecosystemText": "KM ID — KM Connect (веб) және KM Drive (мобильді қолданба) үшін бірыңғай кіру нүктесі.",
+    "connectTitle": "KM Connect",
+    "connectDesc": "Онлайн-сату, конфигуратор, қаржылық есеп, брондау және сервис жазбасы.",
+    "driveTitle": "KM Drive",
+    "driveDesc": "Телематика, диагностика, ТО және смартфон арқылы автокөлікті толық басқару.",
+    "createId": "KM ID жасау",
+    "statYear": "Құрылған жыл",
+    "statModels": "Модельдер",
+    "statWarranty": "Jaqin кепілдігі",
+    "statKm": "км кепілдік",
+    "feat1": "3D конфигуратор",
+    "feat2": "Қаржы калькуляторы",
+    "feat3": "Trade-in онлайн",
+    "feat4": "Тест-драйвке жазылу",
+    "feat5": "Нақты уақытта телематика",
+    "feat6": "OBD диагностика",
+    "feat7": "Жол тарихы",
+    "feat8": "Қашықтан басқару",
+    "scroll": "SCROLL",
+    "allModels": "Барлық модельдер",
+    "kmIdNote": "Бір KM ID — екі өнімге кіру",
+    "specPower": "Қуаты",
+    "specDrive": "Жетек",
+    "spec7y": "7 жыл",
+    "showcaseTitle1": "Премиум кроссовер.",
+    "showcaseTitle2": "Қазақстан үшін жасалған.",
+    "showcaseDesc": "7 жыл / 150 000 км кепілдік. Толық жетек AWD. 3.0T 380 а.к. KG-6 платформасы IIoT және цифрлық егіздермен.",
+    "showcaseLabel": "KM Jaqin 2025",
+    "ecosystemLabel": "KM Экожүйесі",
+    "modelsLineup": "Модель қатары",
+    "ctaTagline": "Брондаңыз.",
+    "ctaDesc": "Жинақтаманы таңдаудан кілт тапсыруға дейін — салонға бармастан.",
+    "modelsHeadline": "Әр модель —",
+    "modelsHeadlineSub": "өз тарихы бар"
+  },
+  "modelsPage": {
+    "title": "Модель қатары",
+    "from": "БАСТАП",
+    "configure": "Баптау",
+    "more": "Толығырақ",
+    "filterAll": "Барлығы",
+    "filterSedan": "Седандар",
+    "filterSuv": "Кроссовер",
+    "filterPrime": "KM Prime",
+    "sortDefault": "Әдепкі",
+    "sortPriceAsc": "Баға: өсу бойынша",
+    "sortPriceDesc": "Баға: кему бойынша",
+    "engine": "Қозғалтқыш",
+    "accel": "0–100 км/сағ",
+    "drive": "Жетек",
+    "segSedan": "седан"
+  },
+  "financePage": {
+    "title": "Қаржы калькуляторы",
+    "tabCredit": "Несие",
+    "tabTradeIn": "Trade-in",
+    "modelLabel": "Автокөлік моделі",
+    "priceLabel": "Бағасы, ₸",
+    "downLabel": "Алғашқы жарна",
+    "termLabel": "Несие мерзімі",
+    "rateLabel": "Пайыздық мөлшерлеме, % жылдық",
+    "months": "ай",
+    "calcTitle": "Несие есебі",
+    "monthlyLabel": "АЙЛЫҚ ТӨЛЕМ",
+    "forMonths": "{{term}} айға",
+    "rowCar": "Автокөлік бағасы",
+    "rowDown": "Алғашқы жарна",
+    "rowLoan": "Несие сомасы",
+    "rowRate": "Мөлшерлеме",
+    "rowTerm": "Мерзім",
+    "rowOverpay": "Артық төлем",
+    "rowTotal": "Жалпы сома",
+    "btnCredit": "Несие рәсімдеу",
+    "btnTest": "Тест-драйв",
+    "tiDesc": "Автокөлігіңізді жаңасына есепке алыңыз. Мәліметтерді енгізсеңіз, бағасын есептейміз.",
+    "tiBrand": "Маркасы",
+    "tiModel": "Моделі",
+    "tiYear": "Шығарылған жылы",
+    "tiMiles": "Жүріс, км",
+    "tiCondition": "Жағдайы",
+    "tiExcellent": "Тамаша",
+    "tiGood": "Жақсы",
+    "tiFair": "Қанағаттанарлық",
+    "tiPoor": "Нашар",
+    "tiCalc": "Бағасын есептеу",
+    "tiCalcLoading": "Есептелуде...",
+    "tiResultTitle": "Автокөлікті бағалау",
+    "tiResultLabel": "ЕСЕПКЕ АЛУ БАҒАСЫ",
+    "tiNewCar": "Жаңа автокөлік",
+    "tiTradeRow": "Trade-in",
+    "tiPayRow": "Төлем сомасы",
+    "tiBookBtn": "Бағалауға жазылу",
+    "tiNote": "Түпкілікті баға — дилерлік орталықта тексергеннен кейін",
+    "tiEmpty": "Форманы толтырып, «Есептеу» батырмасын басыңыз",
+    "unitYear": "жылдық",
+    "unitMonth": "ай."
+  },
+  "bookingPage": {
+    "title": "Автокөлікті брондау",
+    "success": "Брондау рәсімделді",
+    "successNote": "Менеджер 2 сағат ішінде мәліметтерді растау үшін хабарласады.",
+    "toAccount": "Жеке кабинет",
+    "otherModels": "Басқа модельдер",
+    "stepModel": "Модель",
+    "stepDealer": "Дилер",
+    "stepContacts": "Байланыс",
+    "stepConfirm": "Растау",
+    "chooseModel": "Модельді таңдаңыз",
+    "chooseDealer": "Дилерлік орталықты таңдаңыз",
+    "contactData": "Байланыс деректері",
+    "confirm": "Растау",
+    "fieldName": "Аты-жөні",
+    "fieldPhone": "Телефон нөмірі",
+    "fieldEmail": "Email",
+    "fieldComment": "Пікір (міндетті емес)",
+    "commentPlaceholder": "Тілектер...",
+    "paymentType": "Төлем түрі",
+    "payDeposit": "Депозит {{amount}}",
+    "payFull": "Толық төлем",
+    "rowCar": "Автокөлік",
+    "rowDealer": "Дилерлік орталық",
+    "rowBuyer": "Сатып алушы",
+    "rowPhone": "Телефон",
+    "rowEmail": "Email",
+    "btnBack": "← Артқа",
+    "btnNext": "Келесі →",
+    "btnConfirm": "Бронды растау",
+    "placeholderName": "Аты-жөніңіз",
+    "placeholderComment": "Тілектер..."
+  },
+  "authPage": {
+    "title": "Кіру",
+    "welcome": "Қайта келдіңіз",
+    "welcomeSub": "KM ID-ке кіріңіз",
+    "noAccount": "Аккаунт жоқ па? Жоғарыдағы қойындыдан тіркеліңіз.",
+    "createId": "KM ID жасау",
+    "createIdSub": "Kassenov Motors экожүйесіндегі бірыңғай аккаунтыңыз",
+    "ecosystemNote": "KM ID — KM Connect пен KM Drive-қа кіру. Автокөлігіңізді кез келген құрылғыдан басқарыңыз.",
+    "tabLogin": "Кіру",
+    "tabRegister": "KM ID жасау",
+    "fieldEmail": "Email",
+    "fieldPassword": "Құпия сөз",
+    "fieldName": "Аты-жөні",
+    "fieldVin": "Автокөлік VIN нөмірі",
+    "vinHint": "VIN автокөлік құжаттарында көрсетілген. Формат: KMJQ20260000X (13 таңба)",
+    "vinChecking": "VIN тексерілуде...",
+    "vinFound": "✓ Автокөлік табылды:",
+    "vinError": "✗",
+    "minPassword": "Кемінде 8 таңба",
+    "strengthWeak": "Әлсіз",
+    "strengthMed": "Орташа",
+    "strengthStrong": "Күшті",
+    "btnLogin": "KM Connect-ке кіру",
+    "btnLoading": "Кіруде...",
+    "btnRegister": "KM ID жасау",
+    "btnRegLoading": "Аккаунт жасалуда...",
+    "terms": "Тіркелу арқылы Kassenov Motors пайдалану шарттарымен келісесіз",
+    "statYear": "Құрылған жыл",
+    "statWarranty": "Кепілдік",
+    "statKm": "км кепілдік",
+    "errInvalidEmail": "Дұрыс емес email",
+    "errUserNotFound": "Пайдаланушы табылмады",
+    "errWrongPassword": "Қате құпия сөз",
+    "errEmailInUse": "Бұл email пайдаланылуда",
+    "errWeakPassword": "Құпия сөз тым әлсіз",
+    "errTooMany": "Тым көп әрекет. Кейінірек көріңіз.",
+    "errNetwork": "Желі қатесі",
+    "errBadCred": "Дұрыс емес email немесе құпия сөз",
+    "errDefault": "Аутентификация қатесі",
+    "placeholder": "Алибек Қасенов"
+  },
+  "accountPage": {
+    "title": "Жеке кабинет",
+    "kmIdNote": "KM ID — Бірыңғай аккаунт",
+    "kmIdDesc": "KM ID — Kassenov Motors экожүйесіне бірыңғай кіру нүктесі. Барлық конфигурациялар, өтінімдер мен қызмет көрсету тарихы KM Connect пен KM Drive қолданбасында қолжетімді.",
+    "tabOverview": "Шолу",
+    "tabVehicle": "Менің автокөлігім",
+    "tabOrders": "Өтінімдер",
+    "tabTestDrives": "Тест-драйвтер",
+    "tabConfigs": "Конфигурациялар",
+    "tabSettings": "Параметрлер",
+    "statActive": "Белсенді өтінімдер",
+    "statTestDrives": "Тест-драйвтер",
+    "statConfigs": "Конфигурациялар",
+    "statHealth": "Автокөлік денсаулығы",
+    "quickActions": "Жылдам әрекеттер",
+    "qaConfigurator": "Конфигуратор",
+    "qaConfigDesc": "Конфигурация жасау",
+    "qaTestDrive": "Тест-драйв",
+    "qaTestDesc": "Жазылу",
+    "qaService": "Сервис",
+    "qaServiceDesc": "Автокөлікті жазу",
+    "qaFinance": "Калькулятор",
+    "qaFinanceDesc": "Несиені есептеу",
+    "qaBooking": "Брондау",
+    "qaBookDesc": "Автокөлік брондау",
+    "qaCatalog": "Каталог",
+    "qaCatalogDesc": "Барлық модельдер",
+    "myVehicle": "Менің автокөлігім",
+    "noVehicle": "Автокөлік байланыстырылмаған",
+    "noVehicleDesc": "Аккаунт тіркелу кезінде KM Jaqin VIN-ін тіркеңіз.",
+    "regVin": "VIN тіркеу",
+    "health": "Денсаулық",
+    "mileage": "Жүріс",
+    "fuel": "Отын",
+    "battery": "АКБ",
+    "engine": "Қозғалтқыш",
+    "oil": "Май",
+    "myOrders": "Менің өтінімдерім",
+    "myTestDrives": "Тест-драйвтер",
+    "bookNew": "Жазылу",
+    "myConfigs": "Сақталған конфигурациялар",
+    "newConfig": "Жаңа",
+    "openConfig": "Ашу",
+    "options": "опция",
+    "settings": "Параметрлер",
+    "settingName": "Аты",
+    "settingEmail": "Email",
+    "settingVin": "VIN",
+    "settingKmId": "KM ID",
+    "signOut": "Аккаунттан шығу",
+    "statusActive": "Белсенді",
+    "statusDone": "Аяқталды",
+    "statusCancel": "Бас тартылды",
+    "statusUpcoming": "Алдағы",
+    "emptyOrders": "Өтінімдер жоқ",
+    "emptyTestDrives": "Тест-драйв жазбасы жоқ",
+    "emptyConfigs": "Конфигурациялар жоқ",
+    "openConfigurator": "Конфигураторды ашу",
+    "bookCar": "Автокөлік брондау",
+    "notLinked": "Байланыстырылмаған",
+    "booking": "Брондау",
+    "service": "Сервис",
+    "typeBooking": "Брондау",
+    "typeService": "Сервис"
+  },
+  "servicePage": {
+    "title": "Сервиске жазылу",
+    "success": "Жазба рәсімделді",
+    "successNote": "Шебер-қабылдаушы баруыңызға бір сағат бұрын хабарласады.",
+    "toOrders": "Менің жазбаларым",
+    "toHome": "Басты бетке",
+    "stepService": "Қызмет түрі",
+    "stepVin": "Автокөлік деректері",
+    "stepDealer": "Сервис орталығы",
+    "stepDate": "Күні",
+    "vinLabel": "VIN нөмірі",
+    "vinHint": "ТКҚ-да және жүргізушінің есігі жақтауында көрсетілген",
+    "commentLabel": "Сипаттама (міндетті емес)",
+    "commentPlaceholder": "Симптомдарды немесе тілектерді сипаттаңыз...",
+    "submitBtn": "Сервиске жазылу",
+    "howTitle": "Қалай жұмыс істейді",
+    "how1": "Қызметті және орталықты таңдаңыз",
+    "how2": "Күні мен уақытты таңдаңыз",
+    "how3": "Жазбаны растаңыз",
+    "how4": "Шебер сізді қарсы алады",
+    "emergencyTitle": "Жедел жәрдем",
+    "emergencyDesc": "Жолда бұзылдыңыз ба?",
+    "emergencyHours": "Тәулік бойы",
+    "dateSection": "Күні мен уақыты",
+    "svcTO": "Техникалық қызмет көрсету",
+    "svcTODesc": "KM регламенті бойынша жоспарлы ТО",
+    "svcDiag": "Компьютерлік диагностика",
+    "svcDiagDesc": "Барлық жүйелерді толық диагностика",
+    "svcTires": "Шина монтажы",
+    "svcTiresDesc": "Ауыстыру, баланстау, сақтау",
+    "svcBody": "Кузов жөндеу",
+    "svcBodyDesc": "Дөңгелер, сызықтар, бояу",
+    "svcWarranty": "Кепілдік жөндеу",
+    "svcWarrantyDesc": "Кепілдік бойынша ақаулықтарды жою",
+    "svcInsur": "Сақтандыру жағдайы",
+    "svcInsurDesc": "ЖТО мен сақтандыру жағдайларына көмек",
+    "priceFree": "Тегін",
+    "pricePolicy": "полис бойынша",
+    "priceEstimate": "смета бойынша",
+    "priceAgreement": "келісім бойынша",
+    "dur1h": "1–2 сағ",
+    "dur2h": "2–4 сағ",
+    "selectDate": "Күні мен уақытын таңдаңыз",
+    "selectService": "Қызмет пен орталықты таңдаңыз",
+    "price45k": "45 000 ₸ бастап",
+    "price12k": "12 000 ₸ бастап",
+    "price8k": "8 000 ₸ бастап"
+  },
+  "testDrivePage": {
+    "title": "Тест-драйвке жазылу",
+    "success": "Тест-драйв жазылды",
+    "successNote": "Растау {{email}} мекенжайына жіберілді. ЖКУ-ды ұмытпаңыз.",
+    "successEmail": "сіздің email",
+    "toOrders": "Менің жазбаларым",
+    "otherModels": "Басқа модельдер",
+    "stepCar": "Автокөлік",
+    "stepDealer": "Дилерлік орталық",
+    "stepDate": "Күні",
+    "stepTime": "Уақыты",
+    "stepPersonal": "Жеке деректер",
+    "summaryTitle": "Сіздің жазбаңыз",
+    "summaryLocation": "Орналасуы",
+    "summaryDateTime": "Күні мен уақыты",
+    "fieldName": "Аты-жөні",
+    "fieldPhone": "Телефон",
+    "fieldEmail": "Email",
+    "fieldLicense": "ЖКУ сериясы мен нөмірі",
+    "fieldExperience": "Жүргізу өтілі",
+    "submitBtn": "Тест-драйвке жазылу",
+    "freeNote": "Тест-драйв тегін. Жүргізуші куәлігі қажет.",
+    "emailFallback": "сіздің email"
+  },
+  "modelDetail": {
+    "from": "Бастапқы баға",
+    "creditFrom": "Несие бастап",
+    "specs": "Техникалық сипаттамалар",
+    "gallery": "Галерея",
+    "color": "Түс:",
+    "configure": "Жинақтаманы баптау",
+    "book": "Брондау",
+    "testDrive": "Тест-драйв",
+    "calcExact": "Нақты есептеу →",
+    "perMonth": "/ ай",
+    "loanNote": "20% алғашқы жарна, 60 ай мерзімі",
+    "warranty": "Кепілдік",
+    "freeDelivery": "ҚР бойынша тегін жеткізу",
+    "financing": "0%-дан қаржыландыру",
+    "home": "Басты бет",
+    "models": "Модельдер",
+    "specEngine": "Қозғалтқыш",
+    "specDrive": "Жетек",
+    "specTransmission": "КПП",
+    "specAccel": "0–100 км/сағ",
+    "specTopSpeed": "Макс. жылдамдық",
+    "specFuel": "Отын шығыны",
+    "specLength": "Ұзындығы",
+    "specWheelbase": "Дөңгелек базасы",
+    "specWeight": "Салмағы"
+  },
+  "modelsMeta": {
+    "adal": {
+      "name": "KM Adal",
+      "class": "B-класс",
+      "segment": "Городской седан",
+      "tagline": "Городская свобода без компромиссов",
+      "badge": "",
+      "colors": [
+        "Жемчужный белый",
+        "Стальной серый",
+        "Глубокий чёрный",
+        "Сапфировый синий"
+      ],
+      "trims": {
+        "base": {
+          "name": "Base",
+          "wheels": "17\" — спокойный дизайн"
+        },
+        "sport": {
+          "name": "Sport",
+          "wheels": "18\" — спортивный диск"
+        },
+        "premium": {
+          "name": "Premium",
+          "wheels": "19\" — премиум-отделка"
+        }
+      },
+      "engines": {
+        "adal-15t": "1.5T 150 л.с.",
+        "adal-20t": "2.0T 190 л.с."
+      },
+      "options": {
+        "opt-sunroof": "Панорамная крыша",
+        "opt-360cam": "Камера 360°",
+        "opt-heatseat": "Подогрев сидений",
+        "opt-led": "Full LED-оптика",
+        "opt-sound": "Аудиосистема Harman"
+      },
+      "specs": {
+        "engine": "1.5T / 150 л.с.",
+        "drive": "Передний",
+        "transmission": "7-ст. DCT",
+        "acceleration": "8.5 с",
+        "topSpeed": "210 км/ч",
+        "fuel": "6.2 л/100км",
+        "length": "4 480 мм",
+        "wheelbase": "2 690 мм",
+        "weight": "1 350 кг",
+        "warranty": "5 лет / 100 000 км"
+      }
+    },
+    "s5": {
+      "name": "KM S5",
+      "class": "E-класс",
+      "segment": "Бизнес-седан",
+      "tagline": "Статус, выраженный в движении",
+      "badge": "Хит продаж",
+      "colors": [
+        "Чёрный обсидиан",
+        "Платиновый серебристый",
+        "Бордо Руж",
+        "Альпийский белый"
+      ],
+      "trims": {
+        "base": {
+          "name": "Base",
+          "wheels": "18\" — бизнес-класс"
+        },
+        "sport": {
+          "name": "Sport",
+          "wheels": "19\" — двухцветный"
+        },
+        "premium": {
+          "name": "Premium",
+          "wheels": "20\" — кованый стиль"
+        }
+      },
+      "engines": {
+        "s5-20t": "2.0T 245 л.с.",
+        "s5-30t": "3.0T 340 л.с.",
+        "s5-hybrid": "2.0 Hybrid 280 л.с."
+      },
+      "options": {
+        "opt-massage": "Массаж сидений",
+        "opt-360cam": "Камера 360°",
+        "opt-ambient": "Ambient подсветка 64 цвета",
+        "opt-hud": "Head-Up Display",
+        "opt-sound-bw": "B&W Бесшумная аудиосистема",
+        "opt-driver-assist": "Driver Assist Pro"
+      },
+      "specs": {
+        "engine": "2.0T / 245 л.с.",
+        "drive": "Задний",
+        "transmission": "8-ст. AT",
+        "acceleration": "6.1 с",
+        "topSpeed": "250 км/ч",
+        "fuel": "7.8 л/100км",
+        "length": "4 930 мм",
+        "wheelbase": "2 960 мм",
+        "weight": "1 680 кг",
+        "warranty": "5 лет / 120 000 км"
+      }
+    },
+    "maya": {
+      "name": "KM Maya",
+      "class": "S-класс",
+      "segment": "Флагманский седан",
+      "tagline": "Вершина казахстанского совершенства",
+      "badge": "Флагман",
+      "colors": [
+        "Императорский чёрный",
+        "Тёмно-синий ночной",
+        "Шампань"
+      ],
+      "trims": {
+        "base": {
+          "name": "Base",
+          "wheels": "19\" — флагманская база"
+        },
+        "sport": {
+          "name": "Sport",
+          "wheels": "20\" — моноблок"
+        },
+        "premium": {
+          "name": "Premium",
+          "wheels": "21\" — полированный"
+        }
+      },
+      "engines": {
+        "maya-40tv8": "4.0T V8 530 л.с.",
+        "maya-60v12": "6.0 V12 620 л.с."
+      },
+      "options": {
+        "opt-chauffeur": "Chauffeur Package",
+        "opt-night-vision": "Ночное видение",
+        "opt-burmester": "Burmester 4D",
+        "opt-executive-rear": "Executive Rear Suite",
+        "opt-air-susp": "Пневмоподвеска Magic Ride"
+      },
+      "specs": {
+        "engine": "4.0T V8 / 530 л.с.",
+        "drive": "Задний RWD",
+        "transmission": "9-ст. AT",
+        "acceleration": "4.1 с",
+        "topSpeed": "280 км/ч",
+        "fuel": "12.4 л/100км",
+        "length": "5 210 мм",
+        "wheelbase": "3 185 мм",
+        "weight": "2 100 кг",
+        "warranty": "7 лет / 150 000 км"
+      }
+    },
+    "jaqin": {
+      "name": "KM Jaqin",
+      "class": "Премиум SUV",
+      "segment": "Кроссовер",
+      "tagline": "Покорять не значит разрушать",
+      "badge": "Новинка",
+      "colors": [
+        "Терра Браун",
+        "Горный белый",
+        "Хаки металлик",
+        "Ночной синий"
+      ],
+      "trims": {
+        "base": {
+          "name": "Base",
+          "wheels": "18\" — комфорт"
+        },
+        "sport": {
+          "name": "Sport",
+          "wheels": "19\" — off-road стиль"
+        },
+        "premium": {
+          "name": "Premium",
+          "wheels": "20\" — крупный моноблок"
+        }
+      },
+      "engines": {
+        "jaqin-20t": "2.0T 249 л.с.",
+        "jaqin-30t": "3.0T 380 л.с.",
+        "jaqin-hybrid": "2.5 Hybrid 320 л.с."
+      },
+      "options": {
+        "opt-offroad": "Off-Road Package",
+        "opt-tow": "Фаркоп с электроприводом",
+        "opt-panoroof-large": "Двойная панорама",
+        "opt-airsusp-j": "Пневмоподвеска",
+        "opt-7seat": "7-местный салон"
+      },
+      "specs": {
+        "engine": "3.0T / 380 л.с.",
+        "drive": "Полный AWD",
+        "transmission": "8-ст. AT",
+        "acceleration": "5.4 с",
+        "topSpeed": "245 км/ч",
+        "fuel": "10.8 л/100км",
+        "length": "4 870 мм",
+        "wheelbase": "2 900 мм",
+        "weight": "2 050 кг",
+        "warranty": "7 лет / 150 000 км"
+      }
+    },
+    "la-vedette": {
+      "name": "KM La Vedette",
+      "class": "Prime — Суперкар",
+      "segment": "KM Prime",
+      "tagline": "99 экземпляров. Твой — один из них.",
+      "badge": "Limited 99",
+      "colors": [
+        "Carbon Black",
+        "Lunar Silver"
+      ],
+      "trims": {
+        "base": {
+          "name": "Base",
+          "wheels": "19\" — трек-легкий"
+        },
+        "sport": {
+          "name": "Sport",
+          "wheels": "20\" — керамика"
+        },
+        "premium": {
+          "name": "Premium",
+          "wheels": "21\" — кованый"
+        }
+      },
+      "engines": {
+        "lv-v8": "4.0T V8 720 л.с."
+      },
+      "options": {
+        "opt-track-pack": "Track Package",
+        "opt-bespoke": "Bespoke Interior",
+        "opt-numbered-plaque": "Именная пластина с номером"
+      },
+      "specs": {
+        "engine": "4.0T Twin-Turbo V8 / 720 л.с.",
+        "drive": "Задний RWD",
+        "transmission": "7-ст. DCT",
+        "acceleration": "2.9 с",
+        "topSpeed": "340 км/ч",
+        "fuel": "15.8 л/100км",
+        "length": "4 420 мм",
+        "wheelbase": "2 650 мм",
+        "weight": "1 480 кг",
+        "warranty": "5 лет / 50 000 км"
+      }
+    },
+    "fidele": {
+      "name": "KM Fidèle",
+      "class": "Prime — GT",
+      "segment": "KM Prime",
+      "tagline": "Grand Tourer. Путь без остановок.",
+      "badge": "Эксклюзив",
+      "colors": [
+        "British Racing Green",
+        "Ivory Cream",
+        "Midnight Blue"
+      ],
+      "trims": {
+        "base": {
+          "name": "Base",
+          "wheels": "18\" — GT классика"
+        },
+        "sport": {
+          "name": "Sport",
+          "wheels": "19\" — touring"
+        },
+        "premium": {
+          "name": "Premium",
+          "wheels": "20\" — polished"
+        }
+      },
+      "engines": {
+        "fidele-i6": "3.0T I6 480 л.с."
+      },
+      "options": {
+        "opt-touring": "Grand Touring Package",
+        "opt-ceramics": "Карбон-керамические тормоза"
+      },
+      "specs": {
+        "engine": "3.0T I6 / 480 л.с.",
+        "drive": "Задний RWD",
+        "transmission": "8-ст. AT",
+        "acceleration": "3.8 с",
+        "topSpeed": "310 км/ч",
+        "fuel": "11.2 л/100км",
+        "length": "4 680 мм",
+        "wheelbase": "2 810 мм",
+        "weight": "1 720 кг",
+        "warranty": "5 лет / 80 000 км"
+      }
+    }
+  },
+  "dealers": {
+    "monSat": "Дс–Сб",
+    "monSun": "Дс–Жс",
+    "rozybakieva": "KM Сервис — Розыбақиева",
+    "dostyk": "KM Сервис — Достық",
+    "nazarbayeva": "KM Сервис — Назарбаева",
+    "rozybakievaAddr": "Розыбақиев к., 247",
+    "dostykAddr": "Достық д., 111",
+    "nazarbayevaAddr": "Назарбаев д., 204",
+    "td_rozybakieva": "KM Орталық — Розыбақиева",
+    "td_dostyk": "KM Орталық — Достық",
+    "td_timiryazeva": "KM Орталық — Тимирязева",
+    "td_nazarbayeva": "KM Орталық — Назарбаева",
+    "td_rozybakievaAddr": "Розыбақиев к., 247",
+    "td_dostykAddr": "Достық д., 111",
+    "td_timiryazevaAddr": "Тимирязев к., 42",
+    "td_nazarbayevaAddr": "Назарбаев д., 204",
+    "bk_rozybakieva": "KM Орталық — Розыбақиева",
+    "bk_dostyk": "KM Орталық — Достық",
+    "bk_timiryazeva": "KM Орталық — Тимирязева",
+    "bk_nazarbayeva": "KM Орталық — Назарбаева",
+    "bk_rozybakievaAddr": "Розыбақиев к., 247, Алматы",
+    "bk_dostykAddr": "Достық д., 111, Алматы",
+    "bk_timiryazevaAddr": "Тимирязев к., 42, Алматы",
+    "bk_nazarbayevaAddr": "Назарбаев д., 204, Алматы",
+    "typeSales": "Сату + Қызмет"
+  }
+}

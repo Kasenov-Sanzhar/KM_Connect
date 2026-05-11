@@ -1,0 +1,758 @@
+{
+  "common": {
+    "retry": "Retry",
+    "loading": "Loading…",
+    "scroll": "SCROLL",
+    "back": "← All models",
+    "overview": "Overview"
+  },
+  "lang": {
+    "switch": "Language"
+  },
+  "nav": {
+    "home": "Home",
+    "models": "Models",
+    "configurator": "Configurator",
+    "finance": "Finance",
+    "service": "Service",
+    "testDrive": "Test drive",
+    "account": "Account",
+    "signOut": "Sign out",
+    "signIn": "Sign in",
+    "mobileAuth": "SIGN IN / KM ID",
+    "mobileAccount": "MY ACCOUNT"
+  },
+  "footer": {
+    "brand": "Kassenov Motors — a Kazakh automotive group. Founded in 2024 in Almaty. Premium quality at a fair price.",
+    "models": "Models",
+    "services": "Services",
+    "contacts": "Contacts",
+    "city": "Almaty",
+    "street": "Rozybakiyev St., 247",
+    "copyright": "© 2024 Kassenov Motors. All rights reserved.",
+    "privacy": "Privacy",
+    "terms": "Terms"
+  },
+  "footerLinks": {
+    "configurator": "Configurator",
+    "financeCalc": "Finance calculator",
+    "booking": "Booking",
+    "account": "Account",
+    "testDrive": "Test drive",
+    "service": "Service"
+  },
+  "social": {
+    "instagram": "Instagram",
+    "telegram": "Telegram",
+    "youtube": "YouTube"
+  },
+  "configurator": {
+    "title": "KM Configurator",
+    "total": "TOTAL",
+    "sceneLoading": "Loading scene…",
+    "viewsAria": "View",
+    "modelLoadError": "Could not load the 3D model. Check your connection and try again.",
+    "tabs": {
+      "color": "Colour",
+      "trim": "Trim",
+      "engine": "Engine",
+      "options": "Options"
+    },
+    "views": {
+      "front": "Front",
+      "side": "Side",
+      "rear": "Rear",
+      "top": "Top"
+    },
+    "finish": {
+      "metallic": "Metallic",
+      "gloss": "Gloss",
+      "matte": "Matte",
+      "satin": "Satin"
+    },
+    "selected": "SELECTED",
+    "wheelsPrefix": "Wheels:",
+    "specLabels": {
+      "engine": "Engine",
+      "accel": "0–100",
+      "drive": "Drive"
+    },
+    "base": "Base",
+    "baseEngine": "Base",
+    "save": "Save configuration",
+    "saved": "✓ Configuration saved",
+    "toBooking": "Continue to booking →",
+    "summary": "Total",
+    "optionsCount": "Options ({{count}} pcs.)",
+    "fuelRow": "Fuel: {{v}}",
+    "accelRow": "0–100: {{v}}"
+  },
+  "home": {
+    "more": "Learn more",
+    "configure": "Configure",
+    "modelsTitle": "Model range",
+    "modelsSubtitle": "Choose your KM",
+    "discover": "Discover more",
+    "ctaTitle": "Contact a dealer",
+    "ctaText": "Book a test drive or get a personal offer.",
+    "ctaBooking": "Booking",
+    "ctaTest": "Test drive",
+    "ecosystemTitle": "Two products. One account.",
+    "ecosystemSub": "Seamless experience.",
+    "ecosystemText": "KM ID is the single entry point for KM Connect (web) and KM Drive (mobile app).",
+    "connectTitle": "KM Connect",
+    "connectDesc": "Online sales, configurator, finance calculator, booking and service.",
+    "driveTitle": "KM Drive",
+    "driveDesc": "Telematics, diagnostics, maintenance and full vehicle control via smartphone.",
+    "createId": "Create KM ID",
+    "statYear": "Founded",
+    "statModels": "Models",
+    "statWarranty": "Jaqin warranty",
+    "statKm": "km warranty",
+    "feat1": "3D configurator",
+    "feat2": "Finance calculator",
+    "feat3": "Online trade-in",
+    "feat4": "Test drive booking",
+    "feat5": "Real-time telematics",
+    "feat6": "OBD diagnostics",
+    "feat7": "Trip history",
+    "feat8": "Remote control",
+    "scroll": "SCROLL",
+    "allModels": "All models",
+    "kmIdNote": "One KM ID — access to both products",
+    "specPower": "Power",
+    "specDrive": "Drive",
+    "spec7y": "7 years",
+    "showcaseTitle1": "Premium crossover.",
+    "showcaseTitle2": "Built for Kazakhstan.",
+    "showcaseDesc": "7-year / 150,000 km warranty. AWD. 3.0T 380 hp. KG-6 platform with IIoT and digital twins.",
+    "showcaseLabel": "KM Jaqin 2025",
+    "ecosystemLabel": "KM Ecosystem",
+    "modelsLineup": "Range",
+    "ctaTagline": "Book yours.",
+    "ctaDesc": "From configuration to key handover — without visiting a showroom.",
+    "modelsHeadline": "Every model —",
+    "modelsHeadlineSub": "a story of its own"
+  },
+  "modelsPage": {
+    "title": "Model range",
+    "from": "FROM",
+    "configure": "Configure",
+    "more": "Learn more",
+    "filterAll": "All",
+    "filterSedan": "Sedans",
+    "filterSuv": "Crossover",
+    "filterPrime": "KM Prime",
+    "sortDefault": "Default",
+    "sortPriceAsc": "Price: ascending",
+    "sortPriceDesc": "Price: descending",
+    "engine": "Engine",
+    "accel": "0–100 km/h",
+    "drive": "Drive",
+    "segSedan": "sedan"
+  },
+  "financePage": {
+    "title": "Finance calculator",
+    "tabCredit": "Credit",
+    "tabTradeIn": "Trade-in",
+    "modelLabel": "Vehicle model",
+    "priceLabel": "Price, ₸",
+    "downLabel": "Down payment",
+    "termLabel": "Loan term",
+    "rateLabel": "Interest rate, % p.a.",
+    "months": "mo",
+    "calcTitle": "Loan breakdown",
+    "monthlyLabel": "MONTHLY PAYMENT",
+    "forMonths": "for {{term}} months",
+    "rowCar": "Vehicle price",
+    "rowDown": "Down payment",
+    "rowLoan": "Loan amount",
+    "rowRate": "Rate",
+    "rowTerm": "Term",
+    "rowOverpay": "Overpayment",
+    "rowTotal": "Total",
+    "btnCredit": "Apply for credit",
+    "btnTest": "Test drive",
+    "tiDesc": "Trade in your car toward a new one. Enter your vehicle details and we will estimate its value.",
+    "tiBrand": "Make",
+    "tiModel": "Model",
+    "tiYear": "Year",
+    "tiMiles": "Mileage, km",
+    "tiCondition": "Condition",
+    "tiExcellent": "Excellent",
+    "tiGood": "Good",
+    "tiFair": "Fair",
+    "tiPoor": "Poor",
+    "tiCalc": "Calculate value",
+    "tiCalcLoading": "Calculating...",
+    "tiResultTitle": "Vehicle valuation",
+    "tiResultLabel": "TRADE-IN VALUE",
+    "tiNewCar": "New vehicle",
+    "tiTradeRow": "Trade-in",
+    "tiPayRow": "To pay",
+    "tiBookBtn": "Book an inspection",
+    "tiNote": "Final valuation at the dealership",
+    "tiEmpty": "Fill in the form and press «Calculate»",
+    "unitYear": "p.a.",
+    "unitMonth": "mo."
+  },
+  "bookingPage": {
+    "title": "Vehicle booking",
+    "success": "Booking confirmed",
+    "successNote": "A manager will contact you within 2 hours to confirm details.",
+    "toAccount": "Account",
+    "otherModels": "Other models",
+    "stepModel": "Model",
+    "stepDealer": "Dealer",
+    "stepContacts": "Contacts",
+    "stepConfirm": "Confirm",
+    "chooseModel": "Choose a model",
+    "chooseDealer": "Choose a dealership",
+    "contactData": "Contact details",
+    "confirm": "Confirm",
+    "fieldName": "Full name",
+    "fieldPhone": "Phone number",
+    "fieldEmail": "Email",
+    "fieldComment": "Comment (optional)",
+    "commentPlaceholder": "Preferences...",
+    "paymentType": "Payment type",
+    "payDeposit": "Deposit {{amount}}",
+    "payFull": "Full payment",
+    "rowCar": "Vehicle",
+    "rowDealer": "Dealership",
+    "rowBuyer": "Buyer",
+    "rowPhone": "Phone",
+    "rowEmail": "Email",
+    "btnBack": "← Back",
+    "btnNext": "Next →",
+    "btnConfirm": "Confirm booking",
+    "placeholderName": "Your full name",
+    "placeholderComment": "Preferences..."
+  },
+  "authPage": {
+    "title": "Sign in",
+    "welcome": "Welcome back",
+    "welcomeSub": "Sign in to KM ID",
+    "noAccount": "No account? Register using the tab above.",
+    "createId": "Create KM ID",
+    "createIdSub": "Your single account across the Kassenov Motors ecosystem",
+    "ecosystemNote": "KM ID gives you access to KM Connect and KM Drive. Manage your vehicle from any device.",
+    "tabLogin": "Sign in",
+    "tabRegister": "Create KM ID",
+    "fieldEmail": "Email",
+    "fieldPassword": "Password",
+    "fieldName": "Full name",
+    "fieldVin": "Vehicle VIN",
+    "vinHint": "VIN is in your vehicle documents. Format: KMJQ20260000X (13 chars)",
+    "vinChecking": "Checking VIN...",
+    "vinFound": "✓ Vehicle found:",
+    "vinError": "✗",
+    "minPassword": "At least 8 characters",
+    "strengthWeak": "Weak",
+    "strengthMed": "Medium",
+    "strengthStrong": "Strong",
+    "btnLogin": "Sign in to KM Connect",
+    "btnLoading": "Signing in...",
+    "btnRegister": "Create KM ID",
+    "btnRegLoading": "Creating account...",
+    "terms": "By registering you agree to the Kassenov Motors terms of use",
+    "statYear": "Founded",
+    "statWarranty": "Warranty",
+    "statKm": "km warranty",
+    "errInvalidEmail": "Invalid email",
+    "errUserNotFound": "User not found",
+    "errWrongPassword": "Wrong password",
+    "errEmailInUse": "Email already in use",
+    "errWeakPassword": "Password too weak",
+    "errTooMany": "Too many attempts. Try again later.",
+    "errNetwork": "Network error",
+    "errBadCred": "Invalid email or password",
+    "errDefault": "Authentication error",
+    "placeholder": "John Doe"
+  },
+  "accountPage": {
+    "title": "Account",
+    "kmIdNote": "KM ID — Unified account",
+    "kmIdDesc": "Your KM ID is the single entry point into the Kassenov Motors ecosystem. All configurations, orders and service history are available in both KM Connect and the KM Drive mobile app.",
+    "tabOverview": "Overview",
+    "tabVehicle": "My vehicle",
+    "tabOrders": "Orders",
+    "tabTestDrives": "Test drives",
+    "tabConfigs": "Configurations",
+    "tabSettings": "Settings",
+    "statActive": "Active orders",
+    "statTestDrives": "Test drives",
+    "statConfigs": "Configurations",
+    "statHealth": "Vehicle health",
+    "quickActions": "Quick actions",
+    "qaConfigurator": "Configurator",
+    "qaConfigDesc": "Create a configuration",
+    "qaTestDrive": "Test drive",
+    "qaTestDesc": "Book a test drive",
+    "qaService": "Service",
+    "qaServiceDesc": "Book service",
+    "qaFinance": "Calculator",
+    "qaFinanceDesc": "Calculate credit",
+    "qaBooking": "Booking",
+    "qaBookDesc": "Book a vehicle",
+    "qaCatalog": "Catalog",
+    "qaCatalogDesc": "All models",
+    "myVehicle": "My vehicle",
+    "noVehicle": "No vehicle linked",
+    "noVehicleDesc": "Register your KM Jaqin VIN when creating your account.",
+    "regVin": "Register VIN",
+    "health": "Health",
+    "mileage": "Mileage",
+    "fuel": "Fuel",
+    "battery": "Battery",
+    "engine": "Engine",
+    "oil": "Oil",
+    "myOrders": "My orders",
+    "myTestDrives": "Test drives",
+    "bookNew": "Book",
+    "myConfigs": "Saved configurations",
+    "newConfig": "New",
+    "openConfig": "Open",
+    "options": "options",
+    "settings": "Settings",
+    "settingName": "Name",
+    "settingEmail": "Email",
+    "settingVin": "VIN",
+    "settingKmId": "KM ID",
+    "signOut": "Sign out",
+    "statusActive": "Active",
+    "statusDone": "Completed",
+    "statusCancel": "Cancelled",
+    "statusUpcoming": "Upcoming",
+    "emptyOrders": "No orders yet",
+    "emptyTestDrives": "No test drive bookings",
+    "emptyConfigs": "No configurations yet",
+    "openConfigurator": "Open configurator",
+    "bookCar": "Book a vehicle",
+    "notLinked": "Not linked",
+    "booking": "Booking",
+    "service": "Service",
+    "typeBooking": "Booking",
+    "typeService": "Service"
+  },
+  "servicePage": {
+    "title": "Book service",
+    "success": "Booking confirmed",
+    "successNote": "The service advisor will contact you an hour before your visit.",
+    "toOrders": "My bookings",
+    "toHome": "Home",
+    "stepService": "Service type",
+    "stepVin": "Vehicle details",
+    "stepDealer": "Service centre",
+    "stepDate": "Date",
+    "vinLabel": "VIN",
+    "vinHint": "Found in your vehicle documents and driver's door jamb",
+    "commentLabel": "Description (optional)",
+    "commentPlaceholder": "Describe symptoms or preferences...",
+    "submitBtn": "Book service",
+    "howTitle": "How it works",
+    "how1": "Choose a service and centre",
+    "how2": "Choose a date and time",
+    "how3": "Confirm the booking",
+    "how4": "The advisor will meet you",
+    "emergencyTitle": "Emergency assistance",
+    "emergencyDesc": "Broken down?",
+    "emergencyHours": "24/7",
+    "dateSection": "Date & time",
+    "svcTO": "Scheduled maintenance",
+    "svcTODesc": "KM factory service schedule",
+    "svcDiag": "Computer diagnostics",
+    "svcDiagDesc": "Full system scan",
+    "svcTires": "Tyre service",
+    "svcTiresDesc": "Swap, balance, storage",
+    "svcBody": "Body repair",
+    "svcBodyDesc": "Dents, scratches, paint",
+    "svcWarranty": "Warranty repair",
+    "svcWarrantyDesc": "Warranty fault rectification",
+    "svcInsur": "Insurance claim",
+    "svcInsurDesc": "Accident & insurance assistance",
+    "priceFree": "Free",
+    "pricePolicy": "by policy",
+    "priceEstimate": "by quote",
+    "priceAgreement": "by agreement",
+    "dur1h": "1–2 h",
+    "dur2h": "2–4 h",
+    "selectDate": "Choose date and time",
+    "selectService": "Choose a service and centre",
+    "price45k": "from 45,000 ₸",
+    "price12k": "from 12,000 ₸",
+    "price8k": "from 8,000 ₸"
+  },
+  "testDrivePage": {
+    "title": "Book a test drive",
+    "success": "Test drive booked",
+    "successNote": "Confirmation sent to {{email}}. Don't forget your driving licence.",
+    "successEmail": "your email",
+    "toOrders": "My bookings",
+    "otherModels": "Other models",
+    "stepCar": "Vehicle",
+    "stepDealer": "Dealership",
+    "stepDate": "Date",
+    "stepTime": "Time",
+    "stepPersonal": "Personal details",
+    "summaryTitle": "Your booking",
+    "summaryLocation": "Location",
+    "summaryDateTime": "Date & time",
+    "fieldName": "Full name",
+    "fieldPhone": "Phone",
+    "fieldEmail": "Email",
+    "fieldLicense": "Driving licence no.",
+    "fieldExperience": "Years of driving",
+    "submitBtn": "Book test drive",
+    "freeNote": "Test drives are free. Driving licence required.",
+    "emailFallback": "your email"
+  },
+  "modelDetail": {
+    "from": "Starting price",
+    "creditFrom": "Credit from",
+    "specs": "Specifications",
+    "gallery": "Gallery",
+    "color": "Colour:",
+    "configure": "Configure",
+    "book": "Book",
+    "testDrive": "Test drive",
+    "calcExact": "Calculate exactly →",
+    "perMonth": "/ mo",
+    "loanNote": "20% down, 60-month term",
+    "warranty": "Warranty",
+    "freeDelivery": "Free delivery in Kazakhstan",
+    "financing": "Finance from 0%",
+    "home": "Home",
+    "models": "Models",
+    "specEngine": "Engine",
+    "specDrive": "Drive",
+    "specTransmission": "Transmission",
+    "specAccel": "0–100 km/h",
+    "specTopSpeed": "Top speed",
+    "specFuel": "Fuel consumption",
+    "specLength": "Length",
+    "specWheelbase": "Wheelbase",
+    "specWeight": "Kerb weight"
+  },
+  "modelsMeta": {
+    "adal": {
+      "name": "KM Adal",
+      "class": "B-class",
+      "segment": "Urban sedan",
+      "tagline": "Urban freedom without compromise",
+      "badge": "",
+      "colors": [
+        "Pearl White",
+        "Steel Grey",
+        "Deep Black",
+        "Sapphire Blue"
+      ],
+      "trims": {
+        "base": {
+          "wheels": "17\" — calm design",
+          "name": "Base"
+        },
+        "sport": {
+          "wheels": "18\" — sporty wheel",
+          "name": "Sport"
+        },
+        "premium": {
+          "wheels": "19\" — premium finish",
+          "name": "Premium"
+        }
+      },
+      "engines": {
+        "adal-15t": "1.5T 150 hp",
+        "adal-20t": "2.0T 190 hp"
+      },
+      "options": {
+        "opt-sunroof": "Panoramic roof",
+        "opt-360cam": "360° camera",
+        "opt-heatseat": "Heated seats",
+        "opt-led": "Full LED lighting",
+        "opt-sound": "Harman sound system"
+      },
+      "specs": {
+        "engine": "1.5T / 150 hp",
+        "drive": "FWD",
+        "transmission": "7-speed DCT",
+        "acceleration": "8.5 s",
+        "topSpeed": "210 km/h",
+        "fuel": "6.2 L/100km",
+        "length": "4 480 mm",
+        "wheelbase": "2 690 mm",
+        "weight": "1 350 kg",
+        "warranty": "5 years / 100,000 km"
+      }
+    },
+    "s5": {
+      "name": "KM S5",
+      "class": "E-class",
+      "segment": "Executive sedan",
+      "tagline": "Status in motion",
+      "badge": "Best seller",
+      "colors": [
+        "Obsidian Black",
+        "Platinum Silver",
+        "Bordeaux",
+        "Alpine White"
+      ],
+      "trims": {
+        "base": {
+          "wheels": "18\" — executive",
+          "name": "Base"
+        },
+        "sport": {
+          "wheels": "19\" — two-tone",
+          "name": "Sport"
+        },
+        "premium": {
+          "wheels": "20\" — forged style",
+          "name": "Premium"
+        }
+      },
+      "engines": {
+        "s5-20t": "2.0T 245 hp",
+        "s5-30t": "3.0T 340 hp",
+        "s5-hybrid": "2.0 Hybrid 280 hp"
+      },
+      "options": {
+        "opt-massage": "Seat massage",
+        "opt-ambient": "64-colour ambient light",
+        "opt-sound-bw": "B&W audio",
+        "opt-driver-assist": "Driver Assist Pro",
+        "opt-360cam": "360° camera",
+        "opt-hud": "Head-Up Display"
+      },
+      "specs": {
+        "engine": "2.0T / 245 hp",
+        "drive": "RWD",
+        "transmission": "8-speed AT",
+        "acceleration": "6.1 s",
+        "topSpeed": "250 km/h",
+        "fuel": "7.8 L/100km",
+        "length": "4 930 mm",
+        "wheelbase": "2 960 mm",
+        "weight": "1 680 kg",
+        "warranty": "5 years / 120,000 km"
+      }
+    },
+    "maya": {
+      "name": "KM Maya",
+      "class": "S-class",
+      "segment": "Flagship sedan",
+      "tagline": "The pinnacle of Kazakh excellence",
+      "badge": "Flagship",
+      "colors": [
+        "Imperial Black",
+        "Midnight Blue",
+        "Champagne"
+      ],
+      "trims": {
+        "base": {
+          "wheels": "19\" — flagship base",
+          "name": "Base"
+        },
+        "sport": {
+          "wheels": "20\" — monoblock",
+          "name": "Sport"
+        },
+        "premium": {
+          "wheels": "21\" — polished",
+          "name": "Premium"
+        }
+      },
+      "engines": {
+        "maya-40tv8": "4.0T V8 530 hp",
+        "maya-60v12": "6.0 V12 620 hp"
+      },
+      "options": {
+        "opt-night-vision": "Night vision",
+        "opt-air-susp": "Magic Ride air suspension",
+        "opt-chauffeur": "Chauffeur Package",
+        "opt-burmester": "Burmester 4D",
+        "opt-executive-rear": "Executive Rear Suite"
+      },
+      "specs": {
+        "engine": "4.0T V8 / 530 hp",
+        "drive": "Rear RWD",
+        "transmission": "9-spd AT",
+        "acceleration": "4.1 s",
+        "topSpeed": "280 km/h",
+        "fuel": "12.4 L/100km",
+        "length": "5 210 mm",
+        "wheelbase": "3 185 mm",
+        "weight": "2 100 kg",
+        "warranty": "7 years / 150,000 km"
+      }
+    },
+    "jaqin": {
+      "name": "KM Jaqin",
+      "class": "Premium SUV",
+      "segment": "Crossover",
+      "tagline": "To conquer is not to destroy",
+      "badge": "New",
+      "colors": [
+        "Terra Brown",
+        "Mountain White",
+        "Khaki metallic",
+        "Night Blue"
+      ],
+      "trims": {
+        "base": {
+          "wheels": "18\" — comfort",
+          "name": "Base"
+        },
+        "sport": {
+          "wheels": "19\" — off-road style",
+          "name": "Sport"
+        },
+        "premium": {
+          "wheels": "20\" — large monoblock",
+          "name": "Premium"
+        }
+      },
+      "engines": {
+        "jaqin-20t": "2.0T 249 hp",
+        "jaqin-30t": "3.0T 380 hp",
+        "jaqin-hybrid": "2.5 Hybrid 320 hp"
+      },
+      "options": {
+        "opt-tow": "Tow hitch with power assist",
+        "opt-panoroof-large": "Double panoramic roof",
+        "opt-airsusp-j": "Air suspension",
+        "opt-7seat": "7-seat interior",
+        "opt-offroad": "Off-Road Package"
+      },
+      "specs": {
+        "engine": "3.0T / 380 hp",
+        "drive": "AWD",
+        "transmission": "8-spd AT",
+        "acceleration": "5.4 s",
+        "topSpeed": "245 km/h",
+        "fuel": "10.8 L/100km",
+        "length": "4 870 mm",
+        "wheelbase": "2 900 mm",
+        "weight": "2 050 kg",
+        "warranty": "7 years / 150,000 km"
+      }
+    },
+    "la-vedette": {
+      "name": "KM La Vedette",
+      "class": "Prime — Supercar",
+      "segment": "KM Prime",
+      "tagline": "99 units. Yours is one of them.",
+      "badge": "Limited 99",
+      "colors": [
+        "Carbon Black",
+        "Lunar Silver"
+      ],
+      "trims": {
+        "base": {
+          "wheels": "19\" — track-light",
+          "name": "Base"
+        },
+        "sport": {
+          "wheels": "20\" — ceramic",
+          "name": "Sport"
+        },
+        "premium": {
+          "wheels": "21\" — forged",
+          "name": "Premium"
+        }
+      },
+      "engines": {
+        "lv-v8": "4.0T V8 720 hp"
+      },
+      "options": {
+        "opt-numbered-plaque": "Numbered plaque",
+        "opt-track-pack": "Track Package",
+        "opt-bespoke": "Bespoke Interior"
+      },
+      "specs": {
+        "engine": "4.0T Twin-Turbo V8 / 720 hp",
+        "drive": "RWD",
+        "transmission": "7-speed DCT",
+        "acceleration": "2.9 s",
+        "topSpeed": "340 km/h",
+        "fuel": "15.8 L/100km",
+        "length": "4 420 mm",
+        "wheelbase": "2 650 mm",
+        "weight": "1 480 kg",
+        "warranty": "5 years / 50,000 km"
+      }
+    },
+    "fidele": {
+      "name": "KM Fidèle",
+      "class": "Prime — GT",
+      "segment": "KM Prime",
+      "tagline": "Grand Tourer. Non-stop journey.",
+      "badge": "Exclusive",
+      "colors": [
+        "British Racing Green",
+        "Ivory Cream",
+        "Midnight Blue"
+      ],
+      "trims": {
+        "base": {
+          "wheels": "18\" — GT classic",
+          "name": "Base"
+        },
+        "sport": {
+          "wheels": "19\" — touring",
+          "name": "Sport"
+        },
+        "premium": {
+          "wheels": "20\" — polished",
+          "name": "Premium"
+        }
+      },
+      "engines": {
+        "fidele-i6": "3.0T I6 480 hp"
+      },
+      "options": {
+        "opt-ceramics": "Carbon-ceramic brakes",
+        "opt-touring": "Grand Touring Package"
+      },
+      "specs": {
+        "engine": "3.0T I6 / 480 hp",
+        "drive": "RWD",
+        "transmission": "8-speed AT",
+        "acceleration": "3.8 s",
+        "topSpeed": "310 km/h",
+        "fuel": "11.2 L/100km",
+        "length": "4 680 mm",
+        "wheelbase": "2 810 mm",
+        "weight": "1 720 kg",
+        "warranty": "5 years / 80,000 km"
+      }
+    }
+  },
+  "dealers": {
+    "monSat": "Mon–Sat",
+    "monSun": "Mon–Sun",
+    "rozybakieva": "KM Service — Rozybakiyev",
+    "dostyk": "KM Service — Dostyk",
+    "nazarbayeva": "KM Service — Nazarbayev",
+    "rozybakievaAddr": "Rozybakiyev St., 247",
+    "dostykAddr": "Dostyk Ave., 111",
+    "nazarbayevaAddr": "Nazarbayev Ave., 204",
+    "td_rozybakieva": "KM Centre — Rozybakiyev",
+    "td_dostyk": "KM Centre — Dostyk",
+    "td_timiryazeva": "KM Centre — Timiryazev",
+    "td_nazarbayeva": "KM Centre — Nazarbayev",
+    "td_rozybakievaAddr": "Rozybakiyev St., 247",
+    "td_dostykAddr": "Dostyk Ave., 111",
+    "td_timiryazevaAddr": "Timiryazev St., 42",
+    "td_nazarbayevaAddr": "Nazarbayev Ave., 204",
+    "bk_rozybakieva": "KM Centre — Rozybakiyev",
+    "bk_dostyk": "KM Centre — Dostyk",
+    "bk_timiryazeva": "KM Centre — Timiryazev",
+    "bk_nazarbayeva": "KM Centre — Nazarbayev",
+    "bk_rozybakievaAddr": "Rozybakiyev St., 247, Almaty",
+    "bk_dostykAddr": "Dostyk Ave., 111, Almaty",
+    "bk_timiryazevaAddr": "Timiryazev St., 42, Almaty",
+    "bk_nazarbayevaAddr": "Nazarbayev Ave., 204, Almaty",
+    "typeSales": "Sales + Service"
+  }
+}
